@@ -1,1 +1,1 @@
-Welcome to the ArmouryFiveM wiki!
+Welcome to the documentation of the Armoury Gamemode & Framework.
